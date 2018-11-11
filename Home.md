@@ -1,0 +1,2 @@
+Welcome to the Plant-Stats wiki!
+Hey guys! This is my plant statistics project that sends your phone push notification when your plants need watering. The code is found on the code sub folder as code.ino and I used an arduino Wemos D1 mini pro.
